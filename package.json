@@ -18,7 +18,7 @@
   "homepage": "https://github.com/rookiemonkey/greatcolorgame#readme",
   "dependencies": {},
   "devDependencies": {
-    "minify": "^5.2.0",
+    "minify": "^15.3.1",
     "ncp": "^2.0.0"
   }
 }
